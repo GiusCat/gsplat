@@ -92,12 +92,12 @@ Dopodiché, si può clonare la repository e fare la build della libreria:
     git clone --recursive git@github.com:GiusCat/gsplat.git
     cd gsplat
     set DISTUTILS_USE_SDK=1
-    pip install .
+    pip install . --no-build-isolation
 
 Infine, si possono installare tutte le altre dependencies:
 
     cd examples
-    pip install -r requirements.txt
+    pip install -r requirements.txt --no-build-isolation
 
 <!-- ### Fix errore pycolmap
 
