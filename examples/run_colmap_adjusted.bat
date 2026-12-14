@@ -13,11 +13,13 @@ rem    run_colmap_adjusted.bat "C:\...\scena"   usa la cartella passata
 rem    (oppure trascina la cartella del progetto sopra questo file)
 rem ===================================================================
 
+set "PROJECT=bedroom"
+
 rem === Percorsi da modificare ===
 rem Cartella dove hai estratto lo zip di COLMAP (contiene COLMAP.bat, bin\ e plugins\)
-set "COLMAP_DIR=C:\Users\Giuseppe Catalano\Downloads\colmap-x64-windows-cuda"
+set "COLMAP_DIR=C:\Users\cltgp\Downloads\colmap-x64-windows-cuda"
 rem Root del progetto: deve contenere la cartella images\
-set "DATA_PATH=C:\Users\Giuseppe Catalano\Downloads\gaussian_things"
+set "DATA_PATH=C:\Users\cltgp\Progetti\gaussian_things\%PROJECT%"
 
 rem === Modello della camera ===
 rem OPENCV: obiettivo normale, stima la distorsione (k1, k2, p1, p2).
